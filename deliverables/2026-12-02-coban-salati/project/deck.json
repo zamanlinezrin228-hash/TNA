@@ -1,0 +1,56 @@
+{
+ "v": 5,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-02T06:42:46Z"
+ },
+ "lists": "css",
+ "format": {
+  "v": 1,
+  "shared": [
+   "project/deck.css"
+  ]
+ },
+ "title": "Çoban salatı — Aşpaz Leyla ilə",
+ "order": [
+  "giris",
+  "inqrediyentler",
+  "dograma",
+  "sous",
+  "final"
+ ],
+ "cover": "giris",
+ "sections": {
+  "s1": {
+   "description": "Leyla introduces the dish and the vegetables.",
+   "start": "giris"
+  },
+  "s2": {
+   "description": "The five ingredients, then a quiz on the odd one out.",
+   "start": "inqrediyentler"
+  },
+  "s3": {
+   "description": "Chopping each vegetable, a knife-safety tip, and a quiz.",
+   "start": "dograma"
+  },
+  "s4": {
+   "description": "Dressing quiz, then whisking the dressing.",
+   "start": "sous"
+  },
+  "s5": {
+   "description": "Pour, toss, serve and recap.",
+   "start": "final"
+  }
+ },
+ "faces": {
+  "baloo-2": {
+   "family": "Baloo 2",
+   "href": "https://fonts.googleapis.com/css2?family=Baloo+2:wght@500..800&display=swap"
+  },
+  "nunito": {
+   "family": "Nunito",
+   "href": "https://fonts.googleapis.com/css2?family=Nunito:wght@600..900&display=swap"
+  }
+ },
+ "designSystems": []
+}
