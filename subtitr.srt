@@ -1,0 +1,1518 @@
+1
+00:00:00,000 --> 00:00:01,660
+Salam.
+
+2
+00:00:01,700 --> 00:00:07,576
+İl başa çatır və hamımızın qarşısında
+vacib bir iş qalır: komandamızın il
+
+3
+00:00:07,616 --> 00:00:11,060
+ərzində gördüyü işə ədalətli qiymət
+vermək.
+
+4
+00:00:11,100 --> 00:00:15,327
+Bu videoda həmin prosesi birlikdə,
+addım-addım keçəcəyik.
+
+5
+00:00:15,367 --> 00:00:21,593
+İlk baxışda proses uzun görünə bilər, amma
+hər addımın öz məntiqi var.
+
+6
+00:00:21,633 --> 00:00:24,593
+Əvvəl ilin mərhələlərini qısaca
+xatırlayacağıq.
+
+7
+00:00:24,633 --> 00:00:29,827
+Sonra platformaya baxacağıq: orada əməkdaş
+nə edir, siz nə edirsiniz.
+
+8
+00:00:29,867 --> 00:00:34,710
+Daha sonra balların nə demək olduğunu,
+onları necə əsaslandırmağı və
+
+9
+00:00:34,750 --> 00:00:37,727
+kalibrasiyanın necə keçdiyini danışacağıq.
+
+10
+00:00:37,767 --> 00:00:43,993
+Axırda isə ən insani hissəyə gələcəyik:
+əməkdaşla söhbət və onun inkişaf planı.
+
+11
+00:00:44,033 --> 00:00:47,093
+Başlayaq.
+
+12
+00:00:47,133 --> 00:00:50,227
+Gəlin əvvəlcə ilin gedişini yada salaq.
+
+13
+00:00:50,267 --> 00:00:56,060
+Çünki yekun qiymət dekabrda birdən-birə
+yaranmır, o, bütün ilin nəticəsidir.
+
+14
+00:00:56,100 --> 00:01:00,227
+İlin əvvəlində, yanvar və fevralda
+məqsədləri müəyyən etmişdik.
+
+15
+00:01:00,267 --> 00:01:04,927
+Hər əməkdaşın KPI-ları, hədəfləri və hər
+hədəfin çəkisi razılaşdırılmışdı.
+
+16
+00:01:04,967 --> 00:01:08,442
+Sonra aralıq görüşlər gəldi: işlər necə
+gedir,
+
+17
+00:01:08,482 --> 00:01:11,193
+harada ilişmişik, nə kömək lazımdır.
+
+18
+00:01:11,233 --> 00:01:17,456
+İlin ortasında, iyul və avqustda isə
+dayanıb altı ayın nəticəsinə baxdıq və
+
+19
+00:01:17,496 --> 00:01:19,627
+inkişaf planını yenilədik.
+
+20
+00:01:19,667 --> 00:01:22,627
+İndi dördüncü, sonuncu mərhələdəyik.
+
+21
+00:01:22,667 --> 00:01:28,360
+Əvvəlki üç mərhələdə yığılan qeydlər bu
+gün sizin ən yaxşı köməkçinizdir.
+
+22
+00:01:28,400 --> 00:01:32,527
+Ona görə başlamazdan əvvəl üç şeyi
+qabağınıza qoyun:
+
+23
+00:01:32,567 --> 00:01:37,293
+KPI kartını, irəliləyiş qeydlərini və ilin
+ortasındakı qiymətləndirməni.
+
+24
+00:01:37,333 --> 00:01:40,427
+Bir rəqəm yadınıza gəlmirsə, təxmin
+etməyin.
+
+25
+00:01:40,467 --> 00:01:43,927
+Mənbəyə baxın, oradan götürün.
+
+26
+00:01:43,967 --> 00:01:48,093
+Bəs bu sonuncu mərhələdə konkret nə baş
+verir?
+
+27
+00:01:48,133 --> 00:01:52,360
+Altı addım var və onların sırası dəyişmir.
+
+28
+00:01:52,400 --> 00:01:57,593
+Birinci addımı əməkdaş atır: qeydlərini
+yazır və kartını təqdim edir.
+
+29
+00:01:57,633 --> 00:02:00,593
+İkinci addım sizindir.
+
+30
+00:02:00,633 --> 00:02:03,027
+Əməkdaşla təkbətək görüşürsünüz, balları
+
+31
+00:02:03,067 --> 00:02:05,827
+seçirsiniz və hər birinin səbəbini
+yazırsınız.
+
+32
+00:02:05,867 --> 00:02:11,348
+Üçüncü addımda şirkətin HR departamenti
+sənədlərə baxır: hər şey yerindədirmi,
+
+33
+00:02:11,388 --> 00:02:12,693
+sübut kifayətdirmi?
+
+34
+00:02:12,733 --> 00:02:15,693
+Dördüncü addım kalibrasiyadır.
+
+35
+00:02:15,733 --> 00:02:20,267
+HR Komitəsi müxtəlif komandaların
+qiymətlərini yan-yana qoyur, suallarını
+
+36
+00:02:20,307 --> 00:02:22,460
+verir və yekun qiyməti təsdiqləyir.
+
+37
+00:02:22,500 --> 00:02:25,460
+Bundan sonra top yenidən sizdədir.
+
+38
+00:02:25,500 --> 00:02:30,048
+Beşinci addımda nəticəni əməkdaşa
+çatdırırsınız, altıncıda isə birlikdə
+
+39
+00:02:30,088 --> 00:02:31,793
+inkişaf planını qurursunuz.
+
+40
+00:02:31,833 --> 00:02:34,793
+Burada bir məqamı yadda saxlayın.
+
+41
+00:02:34,833 --> 00:02:38,460
+Kalibrasiya bitənə qədər sizin yazdığınız
+qiymət təklifdir.
+
+42
+00:02:38,500 --> 00:02:42,627
+Ona görə əməkdaşa əvvəlcədən “sənə B
+yazmışam” deməyin.
+
+43
+00:02:42,667 --> 00:02:47,160
+Sonra dəyişsə, izah etmək çətin olar.
+
+44
+00:02:47,200 --> 00:02:53,493
+Ən çox qarışdırılan yer buradır, ona görə
+iki rolu ayrıca götürək.
+
+45
+00:02:53,533 --> 00:02:56,493
+Əməkdaşdan başlayaq.
+
+46
+00:02:56,533 --> 00:03:00,160
+O, KPI-ları, çəkiləri və balları dəyişə
+bilmir.
+
+47
+00:03:00,200 --> 00:03:02,260
+Bəs nə edə bilir?
+
+48
+00:03:02,300 --> 00:03:05,260
+Qeyd hissəsinə yaza bilir.
+
+49
+00:03:05,300 --> 00:03:06,960
+Bu, formallıq deyil.
+
+50
+00:03:07,000 --> 00:03:11,127
+Öz işini ən yaxşı bilən elə əməkdaşın
+özüdür.
+
+51
+00:03:11,167 --> 00:03:15,517
+Ola bilər ki, sizin görmədiyiniz bir
+nəticə var, ya
+
+52
+00:03:15,557 --> 00:03:18,960
+da hansısa gecikmənin ciddi səbəbi olub.
+
+53
+00:03:19,000 --> 00:03:22,627
+Bunu məhz orada yazır ki, nəzərə alasınız.
+
+54
+00:03:22,667 --> 00:03:27,393
+Yazıb bitirəndən sonra isə kartı mütləq
+təqdim etməlidir.
+
+55
+00:03:27,433 --> 00:03:30,393
+İndi keçək sizə.
+
+56
+00:03:30,433 --> 00:03:35,855
+Kart təqdim olunandan sonra əməkdaşın
+qeydlərini oxuyursunuz, faktları meyarla
+
+57
+00:03:35,895 --> 00:03:40,827
+tutuşdurursunuz və hər hədəf üçün birdən
+beşə qədər bir bal seçirsiniz.
+
+58
+00:03:40,867 --> 00:03:44,427
+Seçdiyiniz balı da mütləq
+əsaslandırırsınız.
+
+59
+00:03:44,467 --> 00:03:50,160
+Yəni sıra belədir: əvvəl əməkdaş təqdim
+edir, sonra siz qiymət verirsiniz.
+
+60
+00:03:50,200 --> 00:03:53,827
+O, təqdim etməyibsə, siz də başlaya
+bilmirsiniz.
+
+61
+00:03:53,867 --> 00:03:58,360
+Komandanıza bunu bir dəfə xatırlatmaq
+kifayətdir.
+
+62
+00:03:58,400 --> 00:04:01,493
+İndi bunun platformada necə göründüyünə
+baxaq.
+
+63
+00:04:01,533 --> 00:04:07,227
+Əsas paneldə MyPerformance kartını tapın
+və “Modula daxil ol” düyməsini basın.
+
+64
+00:04:07,267 --> 00:04:10,227
+Sol menyudan KPİ bölməsini seçin.
+
+65
+00:04:10,267 --> 00:04:15,527
+Siyahıda əməkdaşın statusu görünür. Kartı
+göz ikonu ilə açın.
+
+66
+00:04:15,567 --> 00:04:18,527
+Bu, əməkdaşın real KPI kartıdır.
+
+67
+00:04:18,567 --> 00:04:21,660
+Solda KPI-lar, yanında onların çəkisi
+yazılıb.
+
+68
+00:04:21,700 --> 00:04:26,360
+Ortada birdən beşə qədər xanalar var, amma
+boz rəngdədir.
+
+69
+00:04:26,400 --> 00:04:33,227
+Çünki əməkdaş üçün onlar bağlıdır: o,
+KPI-nı, çəkini və balı dəyişə bilmir.
+
+70
+00:04:33,267 --> 00:04:36,227
+Sağdakı “Qeyd” sütununa diqqət edin.
+
+71
+00:04:36,267 --> 00:04:39,227
+Əməkdaş yalnız bura yazır.
+
+72
+00:04:39,267 --> 00:04:42,360
+Yaxşı qeyd qısa və konkret olur.
+
+73
+00:04:42,400 --> 00:04:46,027
+Məsələn: “Avqust gecikməsi anbar köçü ilə
+bağlıdır”.
+
+74
+00:04:46,067 --> 00:04:49,693
+Bir cümlədir, amma sizə çox şey deyir.
+
+75
+00:04:49,733 --> 00:04:54,460
+Onu oxumasaydınız, bəlkə də gecikməni
+əməkdaşın səhvi sayardınız.
+
+76
+00:04:54,500 --> 00:04:58,627
+Qeydlər hazır olandan sonra əməkdaş kartı
+təqdim edir.
+
+77
+00:04:58,667 --> 00:05:03,027
+Bundan sonra kart sizə keçir.
+
+78
+00:05:03,067 --> 00:05:07,193
+Kart sizə keçdi, indi seçim etmək növbəsi
+sizindir.
+
+79
+00:05:07,233 --> 00:05:11,360
+Əvvəlcə əməkdaşın hər hədəf üzrə qeydini
+açıb oxuyun.
+
+80
+00:05:11,400 --> 00:05:17,193
+Sonra xananın yanındakı üç nöqtəni basın:
+həmin balın meyarı açılır.
+
+81
+00:05:17,233 --> 00:05:20,193
+Hər sətirdə bir xana seçirsiniz.
+
+82
+00:05:20,233 --> 00:05:24,360
+Hansını? Faktiki nəticə hansı balın
+meyarına uyğundursa, onu.
+
+83
+00:05:24,400 --> 00:05:27,360
+Seçdiyiniz balı mütləq əsaslandırırsınız.
+
+84
+00:05:27,400 --> 00:05:34,127
+Bütün hədəflər üzrə seçim edib bitirəndə
+platforma ümumi balı və hərfi özü çıxarır.
+
+85
+00:05:34,167 --> 00:05:37,727
+Kalkulyator lazım deyil.
+
+86
+00:05:37,767 --> 00:05:40,727
+Amma hesabın məntiqini bilmək yaxşıdır.
+
+87
+00:05:40,767 --> 00:05:44,893
+Hər bal öz çəkisinə vurulur və yüzə
+bölünür.
+
+88
+00:05:44,933 --> 00:05:49,593
+Götürək “Proses” hədəfini: çəkisi qırxdır,
+balı, tutaq ki, dörd.
+
+89
+00:05:49,633 --> 00:05:54,827
+Qırx vur dörd, böl yüzə, alınır bir tam
+onda altı.
+
+90
+00:05:54,867 --> 00:05:58,993
+Qalan KPI-lar da belə hesablanır və hamısı
+toplanır.
+
+91
+00:05:59,033 --> 00:06:05,327
+Bizim nümunədə cəm üç tam onda altıdır. Bu
+da C deməkdir.
+
+92
+00:06:05,367 --> 00:06:08,327
+İndi maraqlı hissə.
+
+93
+00:06:08,367 --> 00:06:12,522
+“Proses” hədəfinə dörd yox, beş versəydik,
+cəm düz
+
+94
+00:06:12,562 --> 00:06:15,627
+dörd olardı və reytinq B-yə qalxardı.
+
+95
+00:06:15,667 --> 00:06:22,927
+Çəkisi on olan “Maliyyə” hədəfində isə bir
+ballıq fərq cəmi onda bir əlavə edir.
+
+96
+00:06:22,967 --> 00:06:29,193
+Yəni çəkisi böyük olan KPI-larda bir
+ballıq səhv də nəticəni dəyişə bilər.
+
+97
+00:06:29,233 --> 00:06:32,693
+Orada iki dəfə düşünün.
+
+98
+00:06:32,733 --> 00:06:37,393
+Bal seçirik, amma beş nə deməkdir, üç nə
+deməkdir?
+
+99
+00:06:37,433 --> 00:06:41,127
+Bunu hamımız eyni cür başa düşməliyik.
+
+100
+00:06:41,167 --> 00:06:44,127
+Beşdən başlayaq.
+
+101
+00:06:44,167 --> 00:06:46,227
+Bu, A-dır, müstəsna performans.
+
+102
+00:06:46,267 --> 00:06:49,360
+Söhbət sadəcə yaxşı işləyən adamdan
+getmir.
+
+103
+00:06:49,400 --> 00:06:53,592
+Beş o əməkdaş üçündür ki, bütün hədəfləri
+xeyli
+
+104
+00:06:53,632 --> 00:06:57,193
+üstələyib və bunu il boyu davam etdirib.
+
+105
+00:06:57,233 --> 00:07:01,360
+Qrup üzrə belə əməkdaşların beş-on faiz
+olacağı gözlənilir.
+
+106
+00:07:01,400 --> 00:07:06,060
+Dörd, yəni B, hədəfləri davamlı üstələyən,
+təşəbbüs göstərən əməkdaşdır.
+
+107
+00:07:06,100 --> 00:07:09,660
+Onlar təxminən iyirmi-iyirmi beş faizdir.
+
+108
+00:07:09,700 --> 00:07:14,360
+Üç, yəni C, ən çox səhv başa düşülən
+baldır.
+
+109
+00:07:14,400 --> 00:07:17,360
+Üç pis qiymət deyil.
+
+110
+00:07:17,400 --> 00:07:22,593
+Üç o deməkdir ki, əməkdaş
+razılaşdırdığımız işi görüb, hədəfə çatıb.
+
+111
+00:07:22,633 --> 00:07:27,360
+Əksəriyyət, əlli beş-altmış beş faiz, məhz
+burada olur.
+
+112
+00:07:27,400 --> 00:07:32,226
+İki, yəni D, işin bir hissəsinin
+alındığını, bir hissəsində boşluq
+
+113
+00:07:32,266 --> 00:07:33,627
+qaldığını göstərir.
+
+114
+00:07:33,667 --> 00:07:36,627
+Gözlənilən pay on-on beş faizdir.
+
+115
+00:07:36,667 --> 00:07:42,893
+Bir, yəni E isə minimum tələbə
+çatmamaqdır, payı da beş faizə qədərdir.
+
+116
+00:07:42,933 --> 00:07:46,627
+Belə halda performansın yaxşılaşdırılması
+planı qurulur.
+
+117
+00:07:46,667 --> 00:07:49,627
+Bu faizlər bütün Qrup üçündür.
+
+118
+00:07:49,667 --> 00:07:55,727
+Yəni bir nəfərin nəticəsini yox,
+qiymətlərin ümumi mənzərəsini göstərir.
+
+119
+00:07:55,767 --> 00:07:59,393
+Rəhbərlərin tez-tez verə biləcəyi bir sual
+var:
+
+120
+00:07:59,433 --> 00:08:01,493
+“Əməkdaşın nəticəsi doxsan faizdir.
+
+121
+00:08:01,533 --> 00:08:03,193
+Bu, neçə baldır?”
+
+122
+00:08:03,233 --> 00:08:06,927
+Düzgün cavab belədir: baxır hansı KPI-dır.
+
+123
+00:08:06,967 --> 00:08:08,627
+Cədvələ baxaq.
+
+124
+00:08:08,667 --> 00:08:12,293
+Data dəqiqliyində doxsan faiz cəmi iki
+baldır.
+
+125
+00:08:12,333 --> 00:08:20,127
+Üç bal üçün ən azı doxsan beş, beş bal
+üçün isə tam yüz faiz lazımdır.
+
+126
+00:08:20,167 --> 00:08:25,860
+Amma təlim yolunun tamamlanmasında həmin
+doxsan faiz artıq dörd bal verir.
+
+127
+00:08:25,900 --> 00:08:28,860
+Rəqəm eynidir, bal isə fərqli.
+
+128
+00:08:28,900 --> 00:08:32,593
+Çünki hər KPI-nın öz meyarı var.
+
+129
+00:08:32,633 --> 00:08:37,293
+Ona görə platformadakı status faizinə
+baxıb dərhal bal seçməyin.
+
+130
+00:08:37,333 --> 00:08:43,627
+Status işin nə qədər getdiyini göstərir,
+balı isə meyar müəyyən edir.
+
+131
+00:08:43,667 --> 00:08:50,227
+Ən rahat yol budur: əvvəl meyarı açın,
+sonra faktı götürün və özünüzdən soruşun:
+
+132
+00:08:50,267 --> 00:08:53,527
+bu nəticə hansı xananın təsvirinə düşür?
+
+133
+00:08:53,567 --> 00:08:57,927
+Cavab aydındırsa, balınız hazırdır.
+
+134
+00:08:57,967 --> 00:09:01,060
+İndi prosesin ən vacib qaydasına gəldik.
+
+135
+00:09:01,100 --> 00:09:04,060
+Verdiyiniz hər balın səbəbi olmalıdır.
+
+136
+00:09:04,100 --> 00:09:07,793
+Dörd və beş vermisinizsə, əsaslandırma
+mütləqdir.
+
+137
+00:09:07,833 --> 00:09:10,793
+Əsaslandırma uzun olmalı deyil.
+
+138
+00:09:10,833 --> 00:09:13,393
+Üç suala cavab versin, bəsdir.
+
+139
+00:09:13,433 --> 00:09:16,393
+Nə əldə olunub?
+
+140
+00:09:16,433 --> 00:09:19,393
+Bunu haradan bilirik?
+
+141
+00:09:19,433 --> 00:09:24,693
+Hədəfdən nə ilə yüksəkdir və işə nə xeyri
+dəyib?
+
+142
+00:09:24,733 --> 00:09:27,693
+Gəlin iki cümləni müqayisə edək.
+
+143
+00:09:27,733 --> 00:09:30,693
+Birincisi:
+
+144
+00:09:30,733 --> 00:09:34,860
+“Çox çalışqandır, həmişə kömək edir,
+komandada hamı razıdır”.
+
+145
+00:09:34,900 --> 00:09:38,527
+Xoş sözlərdir, amma beş balı izah etmir.
+
+146
+00:09:38,567 --> 00:09:41,527
+İkincisi:
+
+147
+00:09:41,567 --> 00:09:47,082
+“Məmnunluq beş üzərindən dörd tam onda
+səkkizdir, hədəfdən yüksəkdir, mənbə on
+
+148
+00:09:47,122 --> 00:09:51,427
+iki təlimin sorğusudur, yeni format təkrar
+sualları azaldıb”.
+
+149
+00:09:51,467 --> 00:09:55,027
+Burada artıq mübahisəyə yer qalmır.
+
+150
+00:09:55,067 --> 00:09:58,027
+Bir də nələrə əsaslanmaq olmaz?
+
+151
+00:09:58,067 --> 00:10:02,193
+Şəxsi münasibətə, iş stajına,
+populyarlığa, “mənə elə gəlir”ə.
+
+152
+00:10:02,233 --> 00:10:05,193
+Son həftələr də sizi aldatmasın.
+
+153
+00:10:05,233 --> 00:10:09,750
+Dekabrda yaxşı işləmək bütün ili əvəz
+etmir,
+
+154
+00:10:09,790 --> 00:10:13,893
+dekabrdakı bir səhv də bütün ili silmir.
+
+155
+00:10:13,933 --> 00:10:15,993
+İndiyə qədər rəqəmlərdən danışdıq.
+
+156
+00:10:16,033 --> 00:10:21,827
+Amma işin ikinci tərəfi də var: nəticə
+necə əldə olunub?
+
+157
+00:10:21,867 --> 00:10:25,493
+KPI bizə “nə edildi” sualının cavabını
+verir.
+
+158
+00:10:25,533 --> 00:10:28,493
+Səriştə isə “necə edildi” sualının.
+
+159
+00:10:28,533 --> 00:10:34,413
+Əməkdaş planı yüz faiz yerinə yetirə
+bilər, amma bunu komanda yoldaşlarını
+
+160
+00:10:34,453 --> 00:10:38,493
+çətin vəziyyətə salaraq edibsə, bunu da
+görməliyik.
+
+161
+00:10:38,533 --> 00:10:43,193
+Hər səriştə üçün il ərzindən bir real
+hadisə tapın.
+
+162
+00:10:43,233 --> 00:10:48,000
+Problem həllinə baxırsınızsa, soruşun: o,
+problemi müvəqqəti bağlayıb, yoxsa
+
+163
+00:10:48,040 --> 00:10:49,960
+səbəbini tapıb aradan qaldırıb?
+
+164
+00:10:50,000 --> 00:10:55,693
+Müştəri fokusluluğunda müştərinin rəyinə
+və cavabın nə qədər tez verildiyinə baxın.
+
+165
+00:10:55,733 --> 00:11:02,027
+Öyrənmədə isə əsas məsələ kursa getmək
+deyil, öyrəndiyini işdə tətbiq etməkdir.
+
+166
+00:11:02,067 --> 00:11:05,027
+İkisini bir-birinə qarışdırmayın.
+
+167
+00:11:05,067 --> 00:11:07,627
+Yüksək rəqəm pis davranışı örtmür.
+
+168
+00:11:07,667 --> 00:11:13,193
+Xoş xasiyyət də yerinə yetirilməyən hədəfi
+əvəz etmir.
+
+169
+00:11:13,233 --> 00:11:16,627
+Kalibrasiya sözünü çox eşidirik, amma
+mənası
+
+170
+00:11:16,667 --> 00:11:20,060
+sadədir: eyni nəticəyə eyni qiymət
+verilsin.
+
+171
+00:11:20,100 --> 00:11:23,060
+Təsəvvür edin, iki əməkdaş var.
+
+172
+00:11:23,100 --> 00:11:26,727
+İkisi də planı yüz faiz yerinə yetirib.
+
+173
+00:11:26,767 --> 00:11:29,727
+Birinin rəhbəri yumşaqdır, beş verib.
+
+174
+00:11:29,767 --> 00:11:32,860
+O birinin rəhbəri sərtdir, üç verib.
+
+175
+00:11:32,900 --> 00:11:35,860
+Ədalətlidirmi?
+
+176
+00:11:35,900 --> 00:11:37,560
+Yox.
+
+177
+00:11:37,600 --> 00:11:41,727
+İş eynidir, qiymət isə rəhbərin
+xasiyyətindən asılı olub.
+
+178
+00:11:41,767 --> 00:11:45,460
+Kalibrasiya məhz bunun qarşısını almaq
+üçündür.
+
+179
+00:11:45,500 --> 00:11:48,460
+Necə keçir?
+
+180
+00:11:48,500 --> 00:11:53,327
+Sessiyadan əvvəl şirkətin HR departamenti
+sənədləri yoxlayır və qiymətlərin necə
+
+181
+00:11:53,367 --> 00:11:55,760
+bölündüyünü göstərən hesabat hazırlayır.
+
+182
+00:11:55,800 --> 00:12:01,241
+Sessiyada HR Komitəsi qiymətləri müqayisə
+edir, əsassız görünənləri sorğulayır və
+
+183
+00:12:01,281 --> 00:12:02,527
+yekun qərarı verir.
+
+184
+00:12:02,567 --> 00:12:07,827
+Sonra qərarlar qeydə alınır, siz də
+nəticəni əməkdaşa çatdırırsınız.
+
+185
+00:12:07,867 --> 00:12:11,493
+Yüksək bal vermisinizsə, belə bir sual
+gözləyin:
+
+186
+00:12:11,533 --> 00:12:14,093
+“Bu balı hansı rəqəm təsdiqləyir?”
+
+187
+00:12:14,133 --> 00:12:17,227
+Əsaslandırmanı düzgün yazmısınızsa, cavab
+artıq oradadır.
+
+188
+00:12:17,267 --> 00:12:20,893
+Yazmamısınızsa, həmin balı müdafiə etmək
+çətin olacaq.
+
+189
+00:12:20,933 --> 00:12:24,933
+Bir sözlə, kalibrasiya sizə etimadsızlıq
+deyil,
+
+190
+00:12:24,973 --> 00:12:28,027
+hamı üçün eyni ölçünün qorunmasıdır.
+
+191
+00:12:28,067 --> 00:12:31,160
+Ekrandakı əyri sizə tanış gələ bilər.
+
+192
+00:12:31,200 --> 00:12:33,860
+Buna normal bölgü deyirik.
+
+193
+00:12:33,900 --> 00:12:39,379
+Fikir sadədir: böyük bir kollektivdə
+insanların çoxu gözlənilən səviyyədə
+
+194
+00:12:39,419 --> 00:12:44,293
+işləyir, çox yüksək və çox aşağı nəticələr
+isə azlıq təşkil edir.
+
+195
+00:12:44,333 --> 00:12:47,293
+Yüz əməkdaşı götürək.
+
+196
+00:12:47,333 --> 00:12:50,960
+Onların təxminən əlli beş-altmış beşi C
+olur.
+
+197
+00:12:51,000 --> 00:12:55,127
+İyirmi-iyirmi beş nəfər B, beş-on nəfər A
+alır.
+
+198
+00:12:55,167 --> 00:13:02,493
+O biri tərəfdə on-on beş nəfər D, beş
+nəfərə qədər isə E olur.
+
+199
+00:13:02,533 --> 00:13:07,193
+Bəs bütün komandam yaxşı işləyibsə, kiməsə
+zorla D yazmalıyam?
+
+200
+00:13:07,233 --> 00:13:10,193
+Xeyr.
+
+201
+00:13:10,233 --> 00:13:13,327
+Bu bölgü istiqamətdir, məcburi kvota
+deyil.
+
+202
+00:13:13,367 --> 00:13:20,693
+Faizə uyğun gəlsin deyə heç kimin balını
+nə qaldırmaq, nə də endirmək olar.
+
+203
+00:13:20,733 --> 00:13:23,114
+Sadəcə, nəticələr bu mənzərədən ciddi
+
+204
+00:13:23,154 --> 00:13:25,927
+fərqlənəndə HR Komitəsi səbəbini
+araşdırır.
+
+205
+00:13:25,967 --> 00:13:29,060
+Səbəb əsaslıdırsa, istisna sənədləşdirilir
+və təsdiqlənir.
+
+206
+00:13:29,100 --> 00:13:33,395
+Yəni komandanızda hamı A və B alıbsa,
+sualı
+
+207
+00:13:33,435 --> 00:13:37,227
+gözləyin və sübutlarınızı hazır tutun.
+
+208
+00:13:37,267 --> 00:13:39,327
+Kalibrasiyada kim nəyə cavabdehdir?
+
+209
+00:13:39,367 --> 00:13:43,593
+Dörd tərəf var, hərəsinin də öz işi.
+
+210
+00:13:43,633 --> 00:13:46,593
+Birincisi sizsiniz, birbaşa rəhbər.
+
+211
+00:13:46,633 --> 00:13:51,279
+Siz təklif edirsiniz: qiymətləndirməni
+bitirirsiniz, sübutları təqdim edirsiniz,
+
+212
+00:13:51,319 --> 00:13:52,860
+sual olanda izah edirsiniz.
+
+213
+00:13:52,900 --> 00:13:56,593
+Axırda təsdiqlənmiş nəticəni əməkdaşa siz
+çatdırırsınız.
+
+214
+00:13:56,633 --> 00:13:59,593
+İkincisi şirkətin HR departamentidir.
+
+215
+00:13:59,633 --> 00:14:05,010
+Prosesi o aparır: sənədləri yoxlayır,
+hesabatı hazırlayır, sessiyanı təşkil
+
+216
+00:14:05,050 --> 00:14:06,960
+edir, qərarları qeydə alır.
+
+217
+00:14:07,000 --> 00:14:09,960
+Üçüncüsü HR Komitəsidir.
+
+218
+00:14:10,000 --> 00:14:11,660
+Son söz onundur.
+
+219
+00:14:11,700 --> 00:14:15,327
+Qiymətləri müqayisə edir, suallarını verir
+və təsdiqləyir.
+
+220
+00:14:15,367 --> 00:14:18,327
+Dördüncüsü isə Qrup HR-dır.
+
+221
+00:14:18,367 --> 00:14:25,548
+O, bir az yuxarıdan baxır: standarta əməl
+olunurmu, bütün Qrup üzrə qərəz və ya
+
+222
+00:14:25,588 --> 00:14:27,193
+qəribə meyl varmı?
+
+223
+00:14:27,233 --> 00:14:30,393
+Lazım olanda məsləhət də verir.
+
+224
+00:14:30,433 --> 00:14:36,998
+Bir cümlə ilə desək: siz təklif edib
+əsaslandırırsınız, HR yoxlayıb təşkil
+
+225
+00:14:37,038 --> 00:14:41,193
+edir, Komitə təsdiqləyir, Qrup HR nəzarət
+edir.
+
+226
+00:14:41,233 --> 00:14:47,460
+Siyasət sənədində bu rollar R, A, C və I
+hərfləri ilə göstərilib.
+
+227
+00:14:47,500 --> 00:14:51,727
+İlk baxışda qarışıq görünür, amma oxumaq
+asandır.
+
+228
+00:14:51,767 --> 00:14:54,727
+R məsuldur, yəni işi görən.
+
+229
+00:14:54,767 --> 00:14:57,860
+A təsdiqləyəndir, yəni son qərarı verən.
+
+230
+00:14:57,900 --> 00:15:00,993
+C məsləhət alınandır, ondan fikir
+soruşulur.
+
+231
+00:15:01,033 --> 00:15:06,293
+I isə məlumatlandırılandır: işdə iştirak
+etmir, amma nəticəni bilməlidir.
+
+232
+00:15:06,333 --> 00:15:09,427
+Cədvəldə solda işlər, yuxarıda tərəflər
+yazılıb.
+
+233
+00:15:09,467 --> 00:15:14,127
+Birinci sətrə baxaq: qiymətləndirməni
+tamamlamaq və sübut təqdim etmək.
+
+234
+00:15:14,167 --> 00:15:17,127
+Rəhbərin altında R var.
+
+235
+00:15:17,167 --> 00:15:19,727
+Deməli, bu işi siz görürsünüz.
+
+236
+00:15:19,767 --> 00:15:23,893
+Yekun qiyməti təsdiqləmək sətrində isə A
+Komitənin altındadır.
+
+237
+00:15:23,933 --> 00:15:26,593
+Deməli, son qərar oradadır.
+
+238
+00:15:26,633 --> 00:15:29,593
+Bütün cədvəli əzbərləməyə ehtiyac yoxdur.
+
+239
+00:15:29,633 --> 00:15:31,293
+Öz sütununuza baxın.
+
+240
+00:15:31,333 --> 00:15:37,560
+Orada iki R var: qiyməti sübutla təqdim
+etmək və nəticəni əməkdaşa çatdırmaq.
+
+241
+00:15:37,600 --> 00:15:39,660
+Bu iki iş sizindir.
+
+242
+00:15:39,700 --> 00:15:45,995
+İki sətirdə isə C görürsünüz: sənədlər
+yoxlananda və qiymətlər sorğulananda
+
+243
+00:15:46,035 --> 00:15:48,360
+sizdən fikir soruşula bilər.
+
+244
+00:15:48,400 --> 00:15:50,460
+İndi keçək söhbətin özünə.
+
+245
+00:15:50,500 --> 00:15:56,193
+Əməkdaşla bir yox, iki görüş planlaşdırın:
+biri kalibrasiyadan əvvəl, biri sonra.
+
+246
+00:15:56,233 --> 00:16:04,093
+Hər birinə təxminən qırx beş dəqiqə ayırın
+və imkan varsa, sakit bir otaq seçin.
+
+247
+00:16:04,133 --> 00:16:07,093
+Birinci görüşdə məqsədiniz dinləməkdir.
+
+248
+00:16:07,133 --> 00:16:11,260
+Qısaca prosesi izah edin, sonra sözü
+əməkdaşa verin:
+
+249
+00:16:11,300 --> 00:16:16,493
+“İlin necə keçdi, nə ilə fəxr edirsən,
+harada çətin oldu?”
+
+250
+00:16:16,533 --> 00:16:19,627
+Sonra qeydlərini açıb KPI-lara bir-bir
+baxın.
+
+251
+00:16:19,667 --> 00:16:22,627
+Fikir ayrılığınız varsa, yazın.
+
+252
+00:16:22,667 --> 00:16:29,993
+Amma bu görüşdə hərf və ya yekun bal
+deməyin, çünki qərar hələ verilməyib.
+
+253
+00:16:30,033 --> 00:16:32,993
+İkinci görüş nəticə təsdiqlənəndən
+sonradır.
+
+254
+00:16:33,033 --> 00:16:36,660
+Burada nəticəni axıra saxlamayın, elə
+əvvəldən deyin.
+
+255
+00:16:36,700 --> 00:16:42,927
+Əməkdaş onsuz da onu gözləyir və deməyənə
+qədər sizi rahat dinləyə bilməyəcək.
+
+256
+00:16:42,967 --> 00:16:48,160
+Sonra səbəbini iki-üç faktla izah edin və
+bir az susun.
+
+257
+00:16:48,200 --> 00:16:51,760
+Qoyun reaksiyasını versin, sualını
+soruşsun.
+
+258
+00:16:51,800 --> 00:16:57,263
+Söhbətin qalan hissəsini isə gələcəyə
+ayırın: növbəti il nə öyrənmək, nəyi
+
+259
+00:16:57,303 --> 00:16:58,527
+dəyişmək istəyir?
+
+260
+00:16:58,567 --> 00:17:04,093
+Növbəti görüşün tarixini də elə orada
+təyin edin.
+
+261
+00:17:04,133 --> 00:17:06,693
+Yaxşı geribildirimi pisindən nə ayırır?
+
+262
+00:17:06,733 --> 00:17:10,293
+Konkretlik.
+
+263
+00:17:10,333 --> 00:17:15,527
+“Əla işləmisən” xoş səslənir, amma əməkdaş
+nəyi təkrarlamalı olduğunu bilmir.
+
+264
+00:17:15,567 --> 00:17:18,660
+“Məsuliyyətsizsən” isə insanı dərhal
+müdafiəyə keçirir.
+
+265
+00:17:18,700 --> 00:17:23,427
+O, artıq sizi eşitmir, özünə haqq
+qazandırmağa başlayır.
+
+266
+00:17:23,467 --> 00:17:29,160
+Bunun əvəzinə dörd hissədən istifadə edin:
+vəziyyət, davranış, təsir, növbəti addım.
+
+267
+00:17:29,200 --> 00:17:32,160
+Məsələn, belə:
+
+268
+00:17:32,200 --> 00:17:35,293
+“Son üç hesabatın ikisi gec gəldi.
+
+269
+00:17:35,333 --> 00:17:37,893
+Buna görə büdcə qərarı ləngidi.
+
+270
+00:17:37,933 --> 00:17:41,027
+Növbəti ay nə dəyişsə, vaxtında çatar?”
+
+271
+00:17:41,067 --> 00:17:45,727
+Fikir verin, burada nə ittiham var, nə də
+etiket.
+
+272
+00:17:45,767 --> 00:17:51,027
+Fakt var, nəticəsi var və birgə həll
+axtarışı var.
+
+273
+00:17:51,067 --> 00:17:54,160
+Tərif də eyni qayda ilə işləyir.
+
+274
+00:17:54,200 --> 00:17:59,813
+“Riski iki həftə əvvəl bildirdin, buna
+görə çatdırılma gecikmədi” cümləsi quru
+
+275
+00:17:59,853 --> 00:18:02,060
+“afərin”dən qat-qat dəyərlidir.
+
+276
+00:18:02,100 --> 00:18:05,060
+Hər şeyi bir söhbətə yığmayın.
+
+277
+00:18:05,100 --> 00:18:10,793
+Ən azı bir güclü tərəf, ən çox iki inkişaf
+sahəsi kifayətdir.
+
+278
+00:18:10,833 --> 00:18:16,360
+Yekun görüşdə əməkdaş ilk dəfə eşitdiyi
+tənqidlə qarşılaşmamalıdır.
+
+279
+00:18:16,400 --> 00:18:20,027
+Hər söhbət rahat keçmir və bu, normaldır.
+
+280
+00:18:20,067 --> 00:18:24,293
+Bir neçə çətin vəziyyətə əvvəlcədən hazır
+olaq.
+
+281
+00:18:24,333 --> 00:18:28,993
+Birincisi: əməkdaş kalibrasiyadan əvvəl
+soruşur ki, “mənə neçə yazmısan?”
+
+282
+00:18:29,033 --> 00:18:31,993
+Açıq danışın:
+
+283
+00:18:32,033 --> 00:18:36,160
+“Mən təklifimi vermişəm, amma o hələ
+kalibrasiyadan keçəcək.
+
+284
+00:18:36,200 --> 00:18:38,860
+Təsdiqlənən kimi səninlə danışacağam”.
+
+285
+00:18:38,900 --> 00:18:41,860
+İkincisi: qiymətlə razılaşmır.
+
+286
+00:18:41,900 --> 00:18:43,560
+Mübahisəyə girməyin, soruşun:
+
+287
+00:18:43,600 --> 00:18:46,560
+“Hansı faktı nəzərə almamışam?”
+
+288
+00:18:46,600 --> 00:18:49,693
+Dediyini yazın və HR ilə paylaşın.
+
+289
+00:18:49,733 --> 00:18:52,827
+Əməkdaşın rəsmi müraciət hüququ da var.
+
+290
+00:18:52,867 --> 00:18:59,160
+Belə müraciətlərə Qrupun baş icraçı
+direktoru və Qrup HR birlikdə baxır.
+
+291
+00:18:59,200 --> 00:19:02,293
+Üçüncüsü: nəticə D və ya E-dir.
+
+292
+00:19:02,333 --> 00:19:05,427
+Ətrafında dolaşmayın, amma sərt də
+olmayın.
+
+293
+00:19:05,467 --> 00:19:12,193
+Gözlənti nə idi, nəticə nə oldu, siz necə
+kömək edəcəksiniz, bunu aydın deyin.
+
+294
+00:19:12,233 --> 00:19:15,927
+E olanda yaxşılaşdırma planı da başlayır.
+
+295
+00:19:15,967 --> 00:19:19,060
+Və nəhayət, maaş və bonus sualı.
+
+296
+00:19:19,100 --> 00:19:22,060
+Burada vəd verməyin.
+
+297
+00:19:22,100 --> 00:19:26,760
+“Bu qərar ayrıca verilir, dəqiqləşdirib
+sənə qayıdacağam” desəniz, kifayətdir.
+
+298
+00:19:26,800 --> 00:19:29,860
+Amma həqiqətən qayıdın.
+
+299
+00:19:29,900 --> 00:19:31,560
+Qiymət verildi.
+
+300
+00:19:31,600 --> 00:19:33,260
+Bəs sonra?
+
+301
+00:19:33,300 --> 00:19:39,527
+Əgər bundan sonra heç nə dəyişmirsə, bütün
+bu zəhmət kağız üzərində qalır.
+
+302
+00:19:39,567 --> 00:19:43,793
+Ona görə növbəti addım fərdi inkişaf
+planıdır.
+
+303
+00:19:43,833 --> 00:19:47,460
+Biz yetmiş, iyirmi, on yanaşmasından
+istifadə edirik.
+
+304
+00:19:47,500 --> 00:19:51,627
+İnsan ən çoxunu, yetmiş faizini işin
+içində öyrənir.
+
+305
+00:19:51,667 --> 00:19:55,293
+İyirmi faizini başqasından: mentordan,
+təcrübəli həmkardan, sizdən.
+
+306
+00:19:55,333 --> 00:19:59,460
+Cəmi on faiz isə təlim və kurslardan
+gəlir.
+
+307
+00:19:59,500 --> 00:20:04,760
+Yəni “onu bir kursa göndərək” hələ inkişaf
+planı deyil.
+
+308
+00:20:04,800 --> 00:20:07,760
+Nümunəyə baxaq.
+
+309
+00:20:07,800 --> 00:20:10,893
+Əməkdaş data dəqiqliyindən iki bal alıb.
+
+310
+00:20:10,933 --> 00:20:15,593
+Məqsəd ikinci rübün sonuna qədər doxsan
+beş faizə çatmaqdır.
+
+311
+00:20:15,633 --> 00:20:22,360
+Bunun üçün aylıq hesabatın yoxlama
+qaydasını özü qurur və üç ay tətbiq edir.
+
+312
+00:20:22,400 --> 00:20:26,527
+İki həftədən bir təcrübəli həmkarı ilə
+hesabata baxır.
+
+313
+00:20:26,567 --> 00:20:30,127
+Üstəlik, bir kurs da bitirir.
+
+314
+00:20:30,167 --> 00:20:36,457
+Planda dörd şey mütləq olsun: ölçülən
+məqsəd, lazım olan dəstək, bitmə tarixi və
+
+315
+00:20:36,497 --> 00:20:37,960
+uğurun göstəricisi.
+
+316
+00:20:38,000 --> 00:20:41,560
+Rüblük görüşlərdə də plana qayıdın.
+
+317
+00:20:41,600 --> 00:20:46,793
+Bir də unutmayın, inkişaf planı təkcə zəif
+nəticə üçün deyil.
+
+318
+00:20:46,833 --> 00:20:50,460
+Ən güclü əməkdaşınızın da böyüməyə
+ehtiyacı var.
+
+319
+00:20:50,500 --> 00:20:56,027
+Ona daha məsuliyyətli iş, yeni layihə
+təklif edin.
+
+320
+00:20:56,067 --> 00:20:59,160
+Gəlin hər şeyi bir yerə yığaq.
+
+321
+00:20:59,200 --> 00:21:04,460
+Bu siyahını hər əməkdaş üçün bir dəfə
+gözdən keçirin.
+
+322
+00:21:04,500 --> 00:21:10,322
+Birinci görüşə qədər: əməkdaş kartı təqdim
+edibmi, qeydlərini oxumusunuzmu, hər KPI
+
+323
+00:21:10,362 --> 00:21:12,793
+üçün rəqəminiz və mənbəyiniz varmı?
+
+324
+00:21:12,833 --> 00:21:19,660
+İlin ortasındakı qeydə də baxın və hər
+səriştə üçün bir nümunə hazırlayın.
+
+325
+00:21:19,700 --> 00:21:22,660
+Platformada: bütün KPI-larda bal
+seçilibmi?
+
+326
+00:21:22,700 --> 00:21:26,327
+Hər bal, xüsusən dörd və beş
+əsaslandırılıbmı?
+
+327
+00:21:26,367 --> 00:21:30,429
+Avtomatik çıxan ümumi bala və hərfə bir də
+baxın:
+
+328
+00:21:30,469 --> 00:21:33,693
+gördüyünüz işin mənzərəsinə uyğundurmu?
+
+329
+00:21:33,733 --> 00:21:39,514
+Təsdiqdən sonra: nəticəni şəxsən çatdırın,
+güclü tərəfini və inkişaf sahəsini deyin,
+
+330
+00:21:39,554 --> 00:21:41,593
+planı tarixlərlə razılaşdırın.
+
+331
+00:21:41,633 --> 00:21:43,293
+Hamısı budur.
+
+332
+00:21:43,333 --> 00:21:49,027
+İndi təqviminizi açın və ilk görüşlərin
+vaxtını qoyun, qalanı ardınca gələcək.
+
+333
+00:21:49,067 --> 00:21:52,693
+Sualınız olsa, HR departamentinə yazın,
+kömək edəcəyik.
+
+334
+00:21:52,733 --> 00:21:56,693
+Vaxt ayırdığınız üçün təşəkkür edirik.
